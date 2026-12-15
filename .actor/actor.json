@@ -1,1 +1,18 @@
-{"actorSpecification":1,"buildTag":"latest","dataset":"./dataset_schema.json","defaultRunOptions":{"build":"latest","memoryMbytes":512,"timeoutSecs":3600},"description":"Email extractor and contact details scraper for lead generation: bulk-extract email addresses, phone numbers, and LinkedIn / X / Facebook / Instagram / YouTube / TikTok / GitHub profile URLs from any list of websites, including contact and about pages.","dockerfile":"./Dockerfile","environmentVariables":{},"input":"./input_schema.json","name":"website-contact-extractor","title":"Website Contact & Social Extractor — Emails, Phones & Social Profiles","version":"0.1"}
+{
+  "actorSpecification": 1,
+  "name": "website-contact-extractor",
+  "title": "Website Contact Extractor",
+  "description": "Crawl a website and extract emails, phone numbers, social profiles and contact pages into a clean, deduplicated dataset.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dataset": "./dataset_schema.json",
+  "output": "./output_schema.json",
+  "readme": "../README.md",
+  "categories": ["LEAD_GENERATION", "MARKETING", "WEB_SCRAPING"],
+  "defaultRunOptions": {
+    "build": "latest",
+    "memoryMbytes": 1024,
+    "timeoutSecs": 3600
+  }
+}
