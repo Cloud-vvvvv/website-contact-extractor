@@ -1,0 +1,1 @@
+{"dependencies":{"apify":"^3.0.0"},"description":"Extract emails, phone numbers and social profile URLs from any list of websites. Email extractor / contact details scraper for lead generation.","engines":{"node":">=18"},"main":"src/main.js","name":"website-contact-extractor","scripts":{"start":"node src/main.js","test":"node --test"},"type":"module","version":"0.1.0"}
